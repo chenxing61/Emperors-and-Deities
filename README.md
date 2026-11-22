@@ -2,6 +2,9 @@
 
 *Major Overhaul of literary everything, if you are not satisfied with how civ 5 portrays human civilizations, you ought to try this mod!*
 
+## Additional information for players coming from other civ games instead of Unciv itself
+https://forums.civfanatics.com/threads/playtest-request-unciv-and-emperors-and-deities.703767/
+
 ## What does this mod have:
 
 1. **Overhauled and extended units, buildings, policies, technologies, unit promotions, resources, terrains and tile improvements etc.** To curate a more detailed/immersive experience from neolithic era to future era.
